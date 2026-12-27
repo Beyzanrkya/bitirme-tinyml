@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PlatformIO derleme çıktıları
+.pio/
+
+# Veri (büyük; CWRU sitesinden indirilir)
+data/
+
+# cpp_dogrula.py'nin yeniden ürettiği ara çıktılar
+results/cpp_test/
+
+# Kişisel çalışma notları
+notlar/
+
+# Yerel ayarlar / gizli bilgiler
+.env
+.claude/
+.vscode/
